@@ -1,0 +1,139 @@
+@charset "UTF-8";
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap");
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.menu {
+  background: #2b2a26;
+  color: #f4f1ea;
+  padding: 0 24px;
+  height: 52px;
+  line-height: 52px;
+  z-index: 100;
+}
+.menu__logo {
+  display: inline-block;
+  font-family: "DM Sans", sans-serif;
+  font-weight: 700;
+  font-size: 1rem;
+  color: #f4f1ea;
+}
+.menu__logo::before {
+  content: "📚 ";
+}
+.menu__links {
+  list-style: none;
+  float: right;
+}
+.menu__links li {
+  display: inline-block;
+}
+.menu__links a {
+  display: inline-block;
+  font-family: "DM Sans", sans-serif;
+  font-size: 0.9rem;
+  color: #f4f1ea;
+  text-decoration: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  transition: background 0.15s;
+}
+.menu__links a::after {
+  content: " 📝";
+}
+.menu__links a:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+body {
+  font-family: "DM Sans", sans-serif;
+  background: #f4f1ea;
+  color: #2b2a26;
+  line-height: 1.6;
+  margin: 0 auto;
+}
+
+h1 {
+  font-size: 1.9rem;
+  letter-spacing: -0.5px;
+  margin-bottom: 4px;
+}
+
+.subtitulo {
+  color: #8a857a;
+  margin-bottom: 32px;
+}
+
+ul {
+  list-style: none;
+}
+
+li {
+  border-bottom: 1px solid #ddd7ca;
+}
+
+a {
+  display: block;
+  padding: 14px 8px;
+  text-decoration: none;
+  color: #2b2a26;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.95rem;
+}
+
+a[href] {
+  font-weight: 500;
+}
+
+/* Iconos */
+a[href$=".pdf"]::before {
+  content: url("../../iconos/pdf.png");
+}
+
+a[href$=".xlsx"]::before,
+a[href$=".xls"]::before {
+  content: url("../../iconos/excel.png");
+}
+
+a[href$=".jpg"]::before,
+a[href$=".jpeg"]::before,
+a[href$=".png"]::before {
+  content: url("../../iconos/imagen.png");
+}
+
+a[href$=".doc"]::before,
+a[href$=".docx"]::before {
+  content: url("../../iconos/word.png");
+}
+
+a[href$=".zip"]::before {
+  content: url("../../iconos/zip.png");
+}
+
+a[href$=".mp3"]::before {
+  content: url("../../iconos/audio.png");
+}
+
+a[href$=".mp4"]::before {
+  content: url("../../iconos/video.png");
+}
+
+.leyenda {
+  background: #2b2a26;
+  color: #f4f1ea;
+  padding: 14px 24px;
+  font-size: 0.8rem;
+  text-align: center;
+}
+.leyenda span {
+  display: inline-block;
+  margin: 0 8px;
+}
+.leyenda b {
+  color: #c0492f;
+}
+
+/*# sourceMappingURL=styles.css.map */
